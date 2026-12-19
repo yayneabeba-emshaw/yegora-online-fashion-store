@@ -1,0 +1,117 @@
+body{
+    background:linear-gradient(to top left, rgb(229, 164, 164),white )
+}
+.shop-hero h1,.shop-hero p{
+    text-align:center;
+}
+.shop-hero h1{
+    font-size: 50px;
+    font-style: italic;
+
+}
+.shop-hero p{
+    font-size: 20px;
+    color:black
+}
+.product-toolbar{
+    text-align: center;
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+gap:10px;
+flex-direction: column;
+}
+#sort-products{
+    margin:0px 600px;
+    padding:10px 50px;
+    color:blueviolet;
+    font-size: 16px;
+   
+}
+
+
+.shop-filter{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:30px;
+}
+.shop-filter nav {
+    display: flex;
+   gap: 50px;
+    justify-content: space-between;
+}
+.shop-filter h2{
+    color:rgb(103, 5, 103);
+    font-size: 30px;
+}
+nav a{
+    font-size:18px;
+    color:darkred
+}
+nav a:hover{
+    text-decoration: underline;
+    text-underline-offset: calc(6px);
+    text-decoration-color: black;
+    transform: translateY(-3px);
+    transform: scale(1.1);
+}
+.shop-products{
+    background-color: rgb(248, 198, 205);
+    border-radius: 20%;
+    margin: 10px 50px;
+   
+}
+.shop-products h2{
+    text-align: center;
+    font-size: 30px;
+    font-style: oblique;
+    color:darkmagenta
+}
+.product-card h3{
+    font-size: 22px;
+    color:rgb(141, 60, 60);
+}
+.product-card p{
+    font-size: 20px;
+}
+
+
+.product-card .wishlist svg{
+    margin-top: 25px;
+    width:50px;
+   
+    height: 20px;
+    border: 1px solid  rgb(237, 167, 202);
+}
+.product-card .add-to-cart{
+    width:100px;
+    border: 2px solid  rgb(240, 147, 192);
+    padding: 4px 2px;
+    border-radius: 10px;
+    background-color: rgb(245, 193, 201);
+    font-size: 15px;
+    color: rgb(150, 160, 241);
+  
+}
+.product-grid{
+    margin: 50px 70px;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap:10px;
+    margin-bottom: 70px;
+}
+.product-grid .product-card,
+.wishlist-items .product-card {
+    background-color: rgb(237, 167, 202);
+    padding-bottom: 20px;
+    border-radius: 20px;
+}
+.product-grid .product-card img,
+.wishlist-items .product-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
