@@ -1,0 +1,166 @@
+body{
+    background-color:gainsboro
+}
+.about-hero{
+  background-color: ghostwhite;
+  display: flex;
+ 
+  justify-content: space-between;
+  gap: 10px;
+  padding: 30px;
+}
+.about-hero-text .label, .about-story-content .label{
+   font-size: 13px;
+   font-weight: bold;
+   color:rosybrown;
+   letter-spacing: 1.2px;
+   margin-top: 100px;
+
+}
+.about-hero-text h1,.about-story-content h2{
+  font-family: Playfair;
+  font-size: 50px;
+  color:black;
+  line-height: 1.7;
+  font-style: oblique;
+}
+.about-hero-text .description,.about-story-content .description{
+   font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    line-height: 1.7;
+    width:700px;
+    margin-bottom: 50px;
+}
+.about-hero-text a{
+    padding: 10px;
+    margin-left: 100px;
+   background-color: rgb(233, 176, 176);
+    border-radius: 10px;
+    color:white;
+    border:2px solid black;
+    transition: background-color 3s ease-in-out;
+    
+}
+.about-hero-text a:hover{
+   background-color: rgb(228, 81, 12);
+}
+.about-hero-image{
+    width:700px;
+   
+}
+.about-hero-image img{
+    width:500px;
+    height: 570px;
+    border-radius: 20px;
+}
+.about-hero-image img:hover{
+    transform: rotatey(10deg);
+
+}
+.about-story{
+    display: flex;
+  gap:20px;
+  margin: 70px 200px;
+  background-color:rgb(222, 214, 214);
+  border-radius: 10%;
+  border-left: 15px solid rgb(198, 86, 86);
+ 
+}
+.about-story-image{
+    width:1500px;
+    padding: 30px 5px;
+}
+.about-story-image img{
+    width: 1000px;
+    height: 700px;
+    border-radius: 30px;
+
+}
+.about-story-content{
+    margin-right: 30px;
+}
+.about-mission-vision{
+    display: flex;
+    justify-content: center;
+    margin: 40px 250px;
+    gap:10px;
+}
+.mission-card,.vision-card{
+    border:1px solid rgb(219, 214, 196);
+    padding: 20px;
+    border-right: 5px solid rgb(240, 160, 240);
+    border-radius: 30px;
+}
+.mission-card img,.vision-card img{
+    margin-bottom: 5px;
+    width: 25px;
+    
+}
+.mission-card p,.vision-card p{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+.our-values{
+    text-align: center;
+    margin: 100px 200px;
+    background-color: rgb(230, 243, 248);
+    padding: 70px;
+    border-radius: 10%;
+    
+}
+
+.our-value-cards{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 5px;
+}
+.our-value-card{
+   
+    background-color: rgb(226, 223, 220);
+    padding: 10px;
+    border-radius: 20px;
+    border-top: 5px solid rgb(145, 120, 92);
+}
+.our-value-card h3{
+    font-size: 25px;
+    color: rgb(184, 108, 148);
+}
+.our-value-card p{
+    font-size: 18px;
+}
+.cta{
+    margin: 50px 250px;
+    background-color: #f3eaf3;
+    padding:50px 70px;
+    border-radius: 15px;
+    text-align: center;
+}
+.cta-content .label{
+    font-size: 15px;
+    color:rgb(154, 44, 44)
+
+}
+.cta-content h2{
+    font-size: 35px;
+    font-style: italic;
+    color:indianred;
+
+}
+.cta-content p{
+    font-size:18px;
+    margin-bottom: 20px;
+}
+.cta-content a{
+    padding: 15px 10px;
+    border: 2px solid rgb(214, 175, 175);
+    border-radius: 20px;
+    background-color:thistle;
+   
+}
+.cta-content a:hover{
+    background-color: rgb(223, 146, 117);
+  
+
+}
